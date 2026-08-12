@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mc_xiaoming.GoetySpellSource.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "goety_spell_source.refmap.json",
+  "mixins": [
+    "client.CSwapFocusPacketMixin",
+    "client.CSwapFocusTwoPacketMixin",
+    "item.SoulUsingItemHandlerMixin"
+  ],
+  "client": [
+    "gui.FocusRadialMenuScreenMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
